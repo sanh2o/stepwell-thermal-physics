@@ -1,0 +1,94 @@
+{
+  "study": "stepwell-thermal-physics",
+  "stepwells": [
+    {
+      "id": "rani_ki_vav",
+      "name": "Rani ki Vav",
+      "place": "Patan, Gujarat",
+      "depth_m": 27,
+      "width_m": 20,
+      "aspect_ratio": 1.35,
+      "cover_frac": 0.35,
+      "default_water": 1,
+      "storeys": 7,
+      "note": "UNESCO 7-storey subterranean inverted temple (27 m deep); massive carved sandstone walls lock in deep-earth thermal stability.",
+      "imd_annual_tmean_c": 26.4,
+      "imd_summer_p95_tmax_c": 40.7,
+      "imd_diurnal_swing_c": 13.2
+    },
+    {
+      "id": "chand_baori",
+      "name": "Chand Baori",
+      "place": "Abhaneri, Rajasthan",
+      "depth_m": 20,
+      "width_m": 19,
+      "aspect_ratio": 1.05,
+      "cover_frac": 0.15,
+      "default_water": 1,
+      "storeys": 13,
+      "note": "3,500 narrow symmetrical steps around a deep pyramid shaft; bright geometry shades lower walls even at peak solar noon.",
+      "imd_annual_tmean_c": 25.2,
+      "imd_summer_p95_tmax_c": 42.3,
+      "imd_diurnal_swing_c": 13.8
+    },
+    {
+      "id": "adalaj_vav",
+      "name": "Adalaj ni Vav",
+      "place": "Gandhinagar, Gujarat",
+      "depth_m": 18,
+      "width_m": 9,
+      "aspect_ratio": 2.0,
+      "cover_frac": 0.65,
+      "default_water": 1,
+      "storeys": 5,
+      "note": "Narrow 9 m shaft with roofed octagonal pavilions yields India's highest sky-view shading fraction (~65% covered).",
+      "imd_annual_tmean_c": 26.4,
+      "imd_summer_p95_tmax_c": 40.7,
+      "imd_diurnal_swing_c": 13.2
+    },
+    {
+      "id": "agrasen_baoli",
+      "name": "Agrasen ki Baoli",
+      "place": "New Delhi",
+      "depth_m": 15,
+      "width_m": 15,
+      "aspect_ratio": 1.0,
+      "cover_frac": 0.2,
+      "default_water": 0,
+      "storeys": 3,
+      "note": "Historic Delhi stepwell now dry at the bottom\u2014a live natural experiment showing how lost groundwater weakens cooling.",
+      "imd_annual_tmean_c": 25.2,
+      "imd_summer_p95_tmax_c": 41.8,
+      "imd_diurnal_swing_c": 13.0
+    },
+    {
+      "id": "hampi_pushkarani",
+      "name": "Stepped Tank (Pushkarani)",
+      "place": "Hampi, Karnataka",
+      "depth_m": 7,
+      "width_m": 22,
+      "aspect_ratio": 0.32,
+      "cover_frac": 0.05,
+      "default_water": 1,
+      "storeys": 5,
+      "note": "Shallow open basalt courtyard tank: evaporative water helps, yet wide sky exposure limits shading vs. deep desert vavs.",
+      "imd_annual_tmean_c": 27.0,
+      "imd_summer_p95_tmax_c": 39.7,
+      "imd_diurnal_swing_c": 12.1
+    }
+  ],
+  "sources": [
+    {
+      "label": "IMD 1\u00b0\u00d71\u00b0 Gridded Temperature (2015\u20132024)",
+      "detail": "Ten-year annual mean (deep-earth undisturbed ground temperature proxy), p95 peak summer Tmax, and diurnal swing."
+    },
+    {
+      "label": "Heritage Architectural Dimensions (ASI / UNESCO)",
+      "detail": "Measured shaft depths, top widths, storeys, and pavilion roof-cover fractions for Rani ki Vav, Chand Baori, Adalaj, Agrasen, and Hampi."
+    },
+    {
+      "label": "Passive Cooling & Psychrometrics (Stull Wet-Bulb)",
+      "detail": "Sky-view factor shading, exponential earth-wall damping (z_damp = 5.5 m), and evaporative water-pool cooling effectiveness."
+    }
+  ]
+}

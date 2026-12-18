@@ -1,0 +1,6 @@
+id,name,depth_m,tground_c,water,bottom_c,drop_c,shade_c,earth_c,evap_c
+"rani_ki_vav","Rani ki Vav","27","26.4","YES","30.5","13.5","2.0","8.1","3.5"
+"chand_baori","Chand Baori","20","25.2","YES","30.9","13.1","1.5","8.2","3.4"
+"adalaj_vav","Adalaj ni Vav","18","26.4","YES","30.9","13.1","2.7","6.8","3.6"
+"agrasen_baoli","Agrasen ki Baoli","15","25.2","DRY","35.1","8.9","1.5","7.3","0.0"
+"hampi_pushkarani","Stepped Tank (Pushkarani)","7","27","YES","36.2","7.8","0.4","4.5","2.9"
